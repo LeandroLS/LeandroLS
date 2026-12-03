@@ -22,5 +22,5 @@ I love to learn!
 #### :construction_worker: My Latest Contributions
 
 - [LeandroLS/SnakeGame](https://github.com/LeandroLS/SnakeGame) (2 weeks ago)
-- [LeandroLS/rinha-backend-2026](https://github.com/LeandroLS/rinha-backend-2026) (6 months ago)
-- [zanfranceschi/rinha-de-backend-2026](https://github.com/zanfranceschi/rinha-de-backend-2026) (6 months ago)
+- [LeandroLS/rinha-backend-2026](https://github.com/LeandroLS/rinha-backend-2026) (7 months ago)
+- [zanfranceschi/rinha-de-backend-2026](https://github.com/zanfranceschi/rinha-de-backend-2026) (7 months ago)
